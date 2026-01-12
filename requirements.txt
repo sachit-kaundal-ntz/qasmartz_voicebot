@@ -1,0 +1,15 @@
+fastapi[standard]
+uvicorn
+apscheduler 
+dateparser 
+requests
+pytz
+httpx 
+aiohttp
+langchain
+langchain_community
+langchain_ollama
+langchain_core
+passlib[bcrypt]
+PyJWT 
+psycopg2-binary

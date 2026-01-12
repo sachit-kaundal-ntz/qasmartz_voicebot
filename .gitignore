@@ -1,0 +1,48 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv/*
+
+# Python cache and compiled files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Alembic (DB migrations)
+alembic/
+alembic.ini
+alembic/versions/
+
+# Logs
+logs/
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+.envrc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# pytest / mypy cache
+.pytest_cache/
+.mypy_cache/
+
+# Node (if present)
+node_modules/
+
+# Ignore local SQLite DBs
+*.db
+*.sqlite
