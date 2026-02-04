@@ -1,6 +1,7 @@
 from sqlalchemy import Column, Integer, String, Text, Boolean
 from sqlalchemy.ext.declarative import declarative_base
- 
+from sqlalchemy import Column, Integer, String, DateTime
+from src.database.database import Base 
 Base = declarative_base()
  
 class CSVProcessing(Base):
@@ -33,3 +34,13 @@ class CallRecord(Base):
     recording_url = Column(String, nullable=True)
     summary = Column(Text, nullable=True)
     status = Column(String,nullable=False)
+
+
+class ScheduledCall(Base):
+    __tablename__ = "scheduled_calls"
+
+    id = Column(Integer, primary_key=True, index=True)
+    phone_number = Column(String, nullable=False)
+    name = Column(String)
+    scheduled_time = Column(DateTime, nullable=False)
+    status = Column(String, default="PENDING")  
